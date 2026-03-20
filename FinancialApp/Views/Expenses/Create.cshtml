@@ -1,0 +1,14 @@
+﻿@using FinancialApp.Data
+
+
+@model FinancialApp.Models.Expense;
+
+<div>
+    <h2>Form</h2>
+    <form asp-action="Create" method="post">
+        <div>
+            <label asp-for="Description"></label>
+            <input asp-for="Description"/>
+        </div>
+    </form>
+</div>
